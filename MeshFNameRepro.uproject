@@ -1,0 +1,13 @@
+{
+	"FileVersion": 3,
+	"EngineAssociation": "5.8",
+	"Description": "Engine-only repro: every runtime-created UStaticMesh adds FNames that are never freed",
+	"Modules": [
+		{
+			"Name": "MeshFNameRepro",
+			"Type": "Runtime",
+			"LoadingPhase": "Default",
+			"AdditionalDependencies": ["Engine"]
+		}
+	]
+}
